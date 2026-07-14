@@ -1,0 +1,206 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "title": "Nike ACG Pegasus Trail",
+            "category": "Nike",
+            "price": 599,
+            "brand": "Zara",
+            "sizes": [
+                "41",
+                "42",
+                "43",
+                "44",
+                "45"
+            ],
+            "images": [
+                "/img/NIKE+ACG+PEGASUS+TRAIL.avif",
+                "/img/NIKE+ACG+PEGASUS+TRAIL (1).avif",
+                "/img/NIKE+ACG+PEGASUS+TRAIL (2).avif",
+                "/img/NIKE+ACG+PEGASUS+TRAIL (3).avif"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "male"
+        },
+        {
+            "id": 2,
+            "title": "Nike ACG Pegasus Trail",
+            "category": "Nike",
+            "price": 599,
+            "brand": "Zara",
+            "sizes": [
+                "41",
+                "42",
+                "43",
+                "44",
+                "45"
+            ],
+            "images": [
+                "/img/NIKE+ACG+PEGASUS+TRAIL (4).avif",
+                "/img/NIKE+ACG+PEGASUS+TRAIL (5).avif",
+                "/img/NIKE+ACG+PEGASUS+TRAIL (6).avif",
+                "/img/NIKE+ACG+PEGASUS+TRAIL (7).avif"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "male"
+        },
+        {
+            "id": 3,
+            "title": "Nike Dunk Low SE LNY",
+            "category": "Nike",
+            "price": 1499,
+            "brand": "Velvet Touch",
+            "sizes": [
+                "41",
+                "42",
+                "43",
+                "44",
+                "45"
+            ],
+            "images": [
+                "/img/NIKE+DUNK+LOW.avif",
+                "/img/NIKE+DUNK+LOW (1).avif",
+                "/img/NIKE+DUNK+LOW (2).avif",
+                "/img/NIKE+DUNK+LOW (3).avif"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "male"
+        },
+        {
+            "id": 4,
+            "title": "Air Jordan 1 Retro High OG Flight Club",
+            "category": "Nike",
+            "price": 499,
+            "brand": "Urban Wear",
+            "sizes": [
+                "41",
+                "42",
+                "43",
+                "44",
+                "45"
+            ],
+            "images": [
+                "/img/AIR+JORDAN+1+RETRO+HIGH+OG+FC (2).avif",
+                "/img/AIR+JORDAN+1+RETRO+HIGH+OG+FC (3).avif",
+                "/img/AIR+JORDAN+1+RETRO+HIGH+OG+FC (1).avif",
+                "/img/AIR+JORDAN+1+RETRO+HIGH+OG+FC.avif"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "male"
+        },
+        {
+            "id": 5,
+            "title": "NIIIIIIIIIKE",
+            "category": "Nike",
+            "price": 450,
+            "brand": "Urban Wear",
+            "sizes": [
+                "41",
+                "42",
+                "43",
+                "44",
+                "45"
+            ],
+            "images": [
+                "/img/AIR+FORCE+1+'07+LX+VIBRAM.avif",
+                "/img/AIR+FORCE+1+'07+LX+VIBRAM (3).avif",
+                "/img/AIR+FORCE+1+'07+LX+VIBRAM (2).avif",
+                "/img/AIR+FORCE+1+'07+LX+VIBRAM (1).avif"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "male"
+        },
+        {
+            "id": 6,
+            "title": "Sabrina 3 By Ausar Thompson",
+            "category": "Nike",
+            "price": 450,
+            "brand": "Urban Wear",
+            "sizes": [
+                "34",
+                "35",
+                "36",
+                "37",
+                "38",
+                "39"
+            ],
+            "images": [
+                "/img/SABRINA+3+NBY.avif",
+                "/img/SABRINA+3+NBY (2).avif",
+                "/img/SABRINA+3+NBY (1).avif"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        },
+        {
+            "id": 7,
+            "title": "A'One Stone Mauve",
+            "category": "Nike",
+            "price": 450,
+            "brand": "Urban Wear",
+            "sizes": [
+                "34",
+                "35",
+                "36",
+                "37",
+                "38",
+                "39"
+            ],
+            "images": [
+                "/img/A'ONE (2).avif",
+                "/img/A'ONE.avif",
+                "/img/A'ONE (1).avif"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        },
+        {
+            "id": 8,
+            "title": "Luka 5",
+            "category": "Nike",
+            "price": 450,
+            "brand": "Urban Wear",
+            "sizes": [
+                "34",
+                "35",
+                "36",
+                "37",
+                "38",
+                "39"
+            ],
+            "images": [
+                "/img/JORDAN+LUKA+5+FAM.avif",
+                "/img/JORDAN+LUKA+5+FAM (1).avif",
+                "/img/JORDAN+LUKA+5+FAM (2).avif",
+                "/img/JORDAN+LUKA+5+FAM (3).avif"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        },
+        {
+            "id": 9,
+            "title": "Air Jordan 1 Low",
+            "category": "Nike",
+            "price": 450,
+            "brand": "Urban Wear",
+            "sizes": [
+                "34",
+                "35",
+                "36",
+                "37",
+                "38",
+                "39"
+            ],
+            "images": [
+                "/img/WMNS+AIR+JORDAN+1+LOW.avif",
+                "/img/WMNS+AIR+JORDAN+1+LOW (2).avif",
+                "/img/WMNS+AIR+JORDAN+1+LOW (1).avif"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        }
+    ],
+    "total": 194,
+    "skip": 0,
+    "limit": 30
+}

@@ -1,0 +1,128 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "title": "Black T-Shirt",
+            "category": "clothing",
+            "price": 599,
+            "brand": "Zara",
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "images": [
+                "/img/cgsq00mn.ug5_IMG_01_2110088622051.webp",
+                "/img/frkysfpy.qj3_IMG_04_2110088622051.jpg",
+                "/img/tiuyepyr.ma3_IMG_02_2110088622051.webp"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        },
+        {
+            "id": 2,
+            "title": "Women T-Shirt",
+            "category": "clothing",
+            "price": 499,
+            "brand": "Urban Wear",
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "images": [
+                "/img/djdulb5l.gdn_IMG_03_2110088909596_678f6150-7ad7-4246-b059-d4321815aa8b.webp",
+                "/img/en5avyhx.jhp_IMG_05_2110088909596_fb644046-6db1-4206-8ff0-3d6b1c7608a0.webp",
+                "/img/fehpy32l.zgq_IMG_04_2110088909596_6997c1ab-2670-4fd2-94ac-28cb7e2e7d20.jpg"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        },
+        {
+            "id": 3,
+            "title": "Beige Hoodie Set",
+            "category": "clothing",
+            "price": 1499,
+            "brand": "Velvet Touch",
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "images": [
+                "/img/dl4uz2ud.3fz_IMG_03_2110098266672_5d48aee6-5958-49d1-849e-a823ad0c55da.webp",
+                "/img/wmcq550z.y5q_IMG_02_2110098266672_c4c8b664-c5d1-4458-af52-55c83c4a9ee8.webp",
+                "/img/xxxd0x2g.hhb_IMG_01_2110098266672_712a43f7-94cd-4c10-ac3c-3a3d73d68c5a.webp"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        },
+        {
+            "id": 4,
+            "title": "White Boho Mini Dress",
+            "category": "clothing",
+            "price": 499,
+            "brand": "Urban Wear",
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "images": [
+                "/img/pol_pl_Sukienka-mini-z-ramii-ERMANNO-FIRENZE-89100_1.webp",
+                "/img/pol_pl_Sukienka-mini-z-ramii-ERMANNO-FIRENZE-89100_3.webp",
+                "/img/pol_pl_Sukienka-mini-z-ramii-ERMANNO-FIRENZE-89100_4.webp",
+                "/img/pol_pl_Sukienka-mini-z-ramii-ERMANNO-FIRENZE-89100_5.webp"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        },
+        {
+            "id": 5,
+            "title": "Black Track Pants",
+            "category": "clothing",
+            "price": 450,
+            "brand": "Urban Wear",
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "images": [
+                "/img/77c7d45e1d1808f378b7f9ad6217bd087926a60192a6092868fe5d85f6e2f2c3.webp",
+                "/img/8172aadefa84ae548df39f819717f230611628adf1bd5f5438dbbd68925ab109.webp"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        },
+        {
+            "id": 6,
+            "title": "Floral Midi Dress",
+            "category": "clothing",
+            "price": 450,
+            "brand": "Urban Wear",
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "images": [
+                "/img/32631371_63077862_2048.webp",
+                "/img/32631371_63078404_2048.webp",
+                "/img/32631371_63079334_2048.webp",
+                "/img/32631371_63089867_2048.webp"
+            ],
+            "availabilityStatus": "In Stock",
+            "Gender": "Female"
+        }
+    ],
+    "total": 194,
+    "skip": 0,
+    "limit": 30
+}

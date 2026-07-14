@@ -1,0 +1,177 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Jeans pants",
+      "category": "clothing",
+      "price": 1999,
+      "brand": "Zara",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/img/AR-0114-7148-471_2.avif",
+        "/img/AR-0114-7148-471_3.avif",
+        "/img/AR-0114-7148-471_5.avif"
+      ],
+      "availabilityStatus": "In Stock",
+      "Gender": "Male"
+    },
+    {
+      "id": 2,
+      "title": "Fabric Pants",
+      "category": "clothing",
+      "price": 1759,
+      "brand": "Urban Wear",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/img/AR-1229-4698-104_2.avif",
+        "/img/AR-1229-4698-104_3.avif",
+        "/img/AR-1229-4698-104_5.avif"
+      ],
+      "availabilityStatus": "In Stock",
+      "Gender": "Male"
+    },
+    {
+      "id": 3,
+      "title": "Beach shorts",
+      "category": "clothing",
+      "price": 1499,
+      "brand": "Velvet Touch",
+      "sizes": [],
+      "images": [
+        "/img/AR-4134-7845-001_2.avif",
+        "/img/AR-4134-7845-001_3.avif",
+        "/img/AR-4134-7845-001_5.avif"
+      ],
+      "availabilityStatus": "In Stock",
+      "Gender": "Male"
+    },
+    {
+      "id": 4,
+      "title": "Burgundy Shirt",
+      "category": "clothing",
+      "price": 499,
+      "brand": "Urban Wear",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/img/AR-0153-3024-812_5.avif",
+        "/img/AR-0153-3024-812_6.avif"
+      ],
+      "availabilityStatus": "In Stock",
+      "Gender": "Male"
+    },
+    {
+      "id": 5,
+      "title": "White Shirt",
+      "category": "clothing",
+      "price": 450,
+      "brand": "Urban Wear",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/img/AR-0153-3080-100_5.avif",
+        "/img/AR-0153-3080-100_6.avif"
+      ],
+      "availabilityStatus": "In Stock",
+      "Gender": "Male"
+    },
+    {
+      "id": 6,
+      "title": "Gray Shirt",
+      "category": "clothing",
+      "price": 450,
+      "brand": "Urban Wear",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/img/AR-0153-3080-440_5.avif",
+        "/img/AR-0153-3080-440_6.avif"
+      ],
+      "availabilityStatus": "In Stock",
+      "Gender": "Male"
+    },
+    {
+      "id": 7,
+      "title": "Beige Shirt",
+      "category": "clothing",
+      "price": 550,
+      "brand": "Urban Wear",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/img/AR-4134-7845-001_5.avif",
+        "/img/AR-4134-7845-001_3.avif"
+      ],
+      "availabilityStatus": "In Stock",
+      "Gender": "Male"
+    },
+    {
+      "id": 8,
+      "title": "swing",
+      "category": "clothing",
+      "price": 550,
+      "brand": "Urban Wear",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/img/AR-0196-2588-410_2.avif",
+        "/img/AR-0196-2588-410_3.avif"
+      ],
+      "availabilityStatus": "In Stock",
+      "Gender": "Male"
+    },
+    {
+      "id": 9,
+      "title": "T-Shirt",
+      "category": "clothing",
+      "price": 350,
+      "brand": "Urban Wear",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "images": [
+        "/img/AR-1164-4381-410_2.avif",
+        "/img/AR-1164-4381-410_3.avif",
+        "/img/AR-1164-4381-410_4.avif"
+      ],
+      "availabilityStatus": "In Stock",
+      "Gender": "Male"
+    }
+  ],
+  "total": 194,
+  "skip": 0,
+  "limit": 30
+}
